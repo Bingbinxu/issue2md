@@ -1,1 +1,14 @@
+# Claude local settings
 .claude/settings.local.json
+
+# MCP config (contains secrets — never commit)
+.mcp.json
+
+# Build artifacts
+/bin/
+
+# Test coverage output
+coverage.out
+
+# Generated / result files
+issue-1.md
